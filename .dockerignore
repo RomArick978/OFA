@@ -1,0 +1,14 @@
+.git
+.gitignore
+node_modules
+frontend/node_modules
+frontend/dist
+backend/static
+.venv
+__pycache__
+*.pyc
+.env
+backend/.env
+data/veille.db
+*.md
+!README.md
