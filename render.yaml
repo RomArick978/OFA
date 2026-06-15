@@ -1,0 +1,35 @@
+services:
+  - type: web
+    name: ofa-veille
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: AUTH_ENABLED
+        value: true
+      - key: COOKIE_SECURE
+        value: true
+      - key: PYTHONUNBUFFERED
+        value: 1
+      - key: AUTH_SECRET
+        generateValue: true
+      - key: APP_PASSWORD
+        sync: false
+      - key: ALLOWED_EMAILS
+        sync: false
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASSWORD
+        sync: false
+      - key: SMTP_FROM
+        sync: false
+    disk:
+      name: ofa-data
+      mountPath: /app/data
+      sizeGB: 1

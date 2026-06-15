@@ -1,0 +1,12 @@
+node_modules/
+frontend/dist/
+backend/static/
+.env
+backend/.env
+__pycache__/
+*.pyc
+.venv/
+data/veille.db
+*.xlsx
+!data/OFA-Veille-reference.xlsx
+.DS_Store
