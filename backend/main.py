@@ -44,7 +44,7 @@ from services.auth_service import (
     set_auth_cookie,
     verify_login,
 )
-from middleware.setup import auth_middleware, get_cors_origins, setup_static
+from middleware.setup import auth_middleware, get_cors_origins, setup_static, static_ready
 
 
 @asynccontextmanager
@@ -169,6 +169,7 @@ def health():
     return {
         "status": "ok",
         "service": "OFA CR22",
+        "static_ready": static_ready(),
         "ai_available": bool(api_key and api_key != "sk-your-key-here"),
         "auth_enabled": auth_enabled(),
     }
