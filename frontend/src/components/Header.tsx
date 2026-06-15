@@ -44,7 +44,7 @@ export function Header({
               <Target className="w-5 h-5 text-white" />
             </div>
             <div>
-              <h1 className="text-xl font-bold text-white tracking-tight">OFA Veille</h1>
+              <h1 className="text-xl font-bold text-white tracking-tight">OFA CR22</h1>
               <p className="text-xs text-slate-400">Plateforme automatisée · Veille &amp; diffusion</p>
             </div>
           </div>

@@ -1,6 +1,6 @@
-# OFA Veille
+# OFA CR22
 
-Plateforme automatisée de veille stratégique Once For All : collecte RSS/web/LinkedIn, qualification, base Excel 18 colonnes, diffusion par email.
+Plateforme automatisée de veille stratégique Once For All (CR22) : collecte RSS/web/LinkedIn, qualification, base Excel 18 colonnes, diffusion par email.
 
 ## Fonctionnalités
 
@@ -31,13 +31,12 @@ En local, `AUTH_ENABLED=false` par défaut (pas de login).
 
 ## GitHub perso
 
+Repo : [RomArick978/OFA](https://github.com/RomArick978/OFA) (code poussé sur `main`)
+
+Pour renommer en **OFA-CR22** : GitHub → *Settings* → *Repository name* → `OFA-CR22`, puis :
+
 ```powershell
-git init
-git add .
-git commit -m "OFA Veille platform"
-git branch -M main
-git remote add origin https://github.com/VOTRE_USER/ofa.git
-git push -u origin main
+git remote set-url origin https://github.com/RomArick978/OFA-CR22.git
 ```
 
 **Ne jamais pousser :** `backend/.env`, `data/veille.db`, `node_modules/`
@@ -53,7 +52,7 @@ Créez un repo vide sur GitHub, puis poussez le code (voir ci-dessus).
 ### 2. Déployer sur [Render](https://render.com)
 
 1. **New → Blueprint** (ou Web Service Docker)
-2. Connectez votre repo GitHub `ofa`
+2. Connectez votre repo GitHub `OFA-CR22`
 3. Render détecte `render.yaml` automatiquement
 
 ### 3. Variables d'environnement (Render Dashboard)

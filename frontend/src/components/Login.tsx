@@ -35,7 +35,7 @@ export function Login({ authEnabled, whitelistCount, onSuccess }: LoginProps) {
           <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-ofa-500 to-ofa-700 flex items-center justify-center mx-auto shadow-lg shadow-ofa-500/30">
             <Shield className="w-8 h-8 text-white" />
           </div>
-          <h1 className="text-2xl font-bold text-white mt-4">OFA Veille</h1>
+          <h1 className="text-2xl font-bold text-white mt-4">OFA CR22</h1>
           <p className="text-slate-400 text-sm mt-1">Accès réservé — whitelist active</p>
         </div>
 

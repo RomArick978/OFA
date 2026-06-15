@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: ofa-veille
+    name: ofa-cr22
     runtime: docker
     plan: free
     dockerfilePath: ./Dockerfile

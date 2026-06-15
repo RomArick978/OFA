@@ -54,7 +54,7 @@ async def lifespan(app: FastAPI):
     yield
 
 
-app = FastAPI(title="OFA Veille API", version="2.0.0", lifespan=lifespan)
+app = FastAPI(title="OFA CR22 API", version="2.0.0", lifespan=lifespan)
 
 app.middleware("http")(auth_middleware)
 
@@ -168,7 +168,7 @@ def health():
     api_key = os.getenv("OPENAI_API_KEY", "")
     return {
         "status": "ok",
-        "service": "OFA Veille",
+        "service": "OFA CR22",
         "ai_available": bool(api_key and api_key != "sk-your-key-here"),
         "auth_enabled": auth_enabled(),
     }
